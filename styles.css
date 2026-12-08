@@ -236,3 +236,4 @@ details p { color: var(--muted); padding-bottom: 0.75rem; }
   .ok { display: none; }
   .queue li { grid-template-columns: auto minmax(0, 1fr); }
 }
+.currency-note { color: var(--muted); font-size: 0.9rem; margin-top: 1.5rem; }
