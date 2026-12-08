@@ -242,3 +242,8 @@ details p { color: var(--muted); padding-bottom: 0.75rem; }
 .case-stat span { display: block; font-weight: 600; margin: 0.5rem 0 1rem; }
 .case-stat p { color: var(--muted); margin: 0; }
 .portrait img { width: 142px; height: 142px; border-radius: 50%; border: 3px solid var(--accent); box-shadow: 0 0 36px -6px rgba(255, 42, 166, 0.55); }
+.quote { background: var(--surface); border: 1px solid var(--line); display: flex; flex-direction: column; }
+.quote p { color: var(--soft); flex: 1; }
+.quote p::before { content: "★★★★★"; display: block; color: var(--accent); letter-spacing: 0.15em; font-size: 0.9rem; margin-bottom: 0.9rem; }
+.quote footer { font-weight: 700; color: var(--text); }
+.quote footer span { display: block; font-weight: 400; color: var(--muted); font-size: 0.82rem; margin-top: 0.15rem; }
