@@ -1,0 +1,6 @@
+# PREVIEW: blocks all crawlers. At launch, replace everything below with:
+#   User-agent: *
+#   Allow: /
+#   Sitemap: https://jenettia.com/sitemap.xml
+User-agent: *
+Disallow: /
