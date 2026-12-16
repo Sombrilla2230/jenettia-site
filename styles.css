@@ -232,6 +232,21 @@ details p { color: var(--muted); padding-bottom: 0.75rem; }
 .audit .jobs-lists h3 { font-size: 1.15rem; margin: 0 0 0.9rem; }
 .audit .jobs-lists .ticks li:last-child { margin-bottom: 0; }
 
+/* Businesses Jen runs */
+.biz { border-top: 1px solid var(--line); }
+.biz-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1rem; margin-top: 2.25rem; }
+.biz-card { display: flex; flex-direction: column; gap: 0.6rem; padding: 1.5rem; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); text-decoration: none; color: var(--text); transition: border-color 0.15s, transform 0.15s; }
+.biz-card:hover { border-color: var(--accent); color: var(--text); transform: translateY(-2px); }
+.biz-name { font-weight: 800; font-size: 1.2rem; letter-spacing: -0.02em; }
+.biz-what { color: var(--soft); font-size: 0.95rem; flex: 1; }
+.biz-url { color: var(--accent); font-weight: 600; font-size: 0.88rem; }
+
+@media (max-width: 900px) {
+  .biz-grid { grid-template-columns: 1fr 1fr; }
+}
+@media (max-width: 520px) {
+  .biz-grid { grid-template-columns: 1fr; }
+}
 @media (max-width: 900px) {
   .hero-grid, .jobs-grid, .case, .offer-grid, .about-grid, .guide-grid { grid-template-columns: 1fr; }
   .queue-wrap { max-width: 30rem; }
