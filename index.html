@@ -156,7 +156,7 @@
           <li>Seats capped at 20 so I can answer every question</li>
           <li>Works with the tools you already use, like Gmail, Outlook, Xero and QuickBooks</li>
         </ul>
-        <p class="next-date">Next session: <span class="ph">[Day, date and time, with your local time shown]</span></p>
+        <p class="next-date">Next session: <strong>Friday 15 January 2027, 12pm to 2pm Sydney time (AEDT).</strong><span id="localtime" hidden></span></p>
         <a class="btn btn-primary btn-block" href="https://buy.stripe.com/5kQ5kFbwB1Xh4DD2lV9Zm07">Book my seat for <span data-price="workshop">US$99</span></a>
         <p class="fine">You'll need a paid Claude plan (Pro or higher), which you pay for directly. I'll show you which one suits you.</p>
       </article>
@@ -323,6 +323,19 @@
 
 <script>
   document.getElementById('yr').textContent = new Date().getFullYear();
+  // Show the workshop time in the visitor's own time zone when it differs from Sydney.
+  (function () {
+    try {
+      var start = new Date('2027-01-15T01:00:00Z'), end = new Date('2027-01-15T03:00:00Z');
+      var tz = Intl.DateTimeFormat().resolvedOptions().timeZone;
+      if (!tz || tz === 'Australia/Sydney' || tz === 'Australia/Melbourne' || tz === 'Australia/Hobart' || tz === 'Australia/Canberra') return;
+      var d = new Intl.DateTimeFormat('en-AU', { weekday: 'long', day: 'numeric', month: 'long', hour: 'numeric', minute: '2-digit' });
+      var t = new Intl.DateTimeFormat('en-AU', { hour: 'numeric', minute: '2-digit', timeZoneName: 'short' });
+      var el = document.getElementById('localtime');
+      el.textContent = ' That\u2019s ' + d.format(start) + ' to ' + t.format(end) + ' your time.';
+      el.hidden = false;
+    } catch (e) {}
+  })();
   // Preview only: links still waiting on real URLs say so instead of jumping to the top.
   document.querySelectorAll('[data-todo]').forEach(function (a) {
     a.addEventListener('click', function (e) {
