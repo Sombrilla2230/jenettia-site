@@ -14,28 +14,77 @@ function esc(s) {
 
 function emailHtml(firstName) {
   const hi = firstName ? `Hi ${esc(firstName)},` : "Hi there,";
-  return `<!DOCTYPE html><html><body style="margin:0;padding:0;background:#f4f4f6;">
-<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:#f4f4f6;"><tr><td align="center" style="padding:24px 12px;">
-<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="max-width:560px;background:#07080a;border-radius:16px;">
-<tr><td style="padding:36px 36px 8px;font-family:Arial,Helvetica,sans-serif;">
-<p style="margin:0 0 18px;"><span style="display:inline-block;border:1.5px solid #ff2aa6;border-radius:99px;padding:5px 12px;font-size:11px;font-weight:bold;letter-spacing:2px;color:#ff2aa6;">FREE GUIDE</span></p>
-<h1 style="margin:0 0 18px;font-size:30px;line-height:1.1;color:#ffffff;">5 jobs to hand to <span style="color:#ff2aa6;">AI</span> this week.</h1>
-<p style="margin:0 0 14px;font-size:16px;line-height:1.6;color:#c3c8d0;">${hi}</p>
-<p style="margin:0 0 14px;font-size:16px;line-height:1.6;color:#c3c8d0;">Thanks for grabbing the guide. Here it is:</p>
-<p style="margin:24px 0;"><a href="${GUIDE_URL}" style="display:inline-block;background:#ff2aa6;color:#0b0b0d;text-decoration:none;font-weight:bold;font-size:16px;padding:14px 28px;border-radius:99px;">Download the free guide (PDF)</a></p>
-<p style="margin:0 0 14px;font-size:16px;line-height:1.6;color:#c3c8d0;">My tip: don't try all five at once. Pick the job you dislike most, try the prompt three times this week, and see how much faster the third go is.</p>
-<p style="margin:0 0 14px;font-size:16px;line-height:1.6;color:#c3c8d0;">And remember the golden rule: AI drafts, you approve.</p>
-<p style="margin:0 0 14px;font-size:16px;line-height:1.6;color:#c3c8d0;">If you have a question, just reply to this email. It comes straight to me.</p>
-<p style="margin:0 0 28px;font-size:16px;line-height:1.6;color:#ffffff;">Jen</p>
+  const P = "#ff2aa6";
+  const font = "font-family:Arial,Helvetica,sans-serif;";
+  const para = `margin:0 0 16px;font-size:16px;line-height:1.6;color:#e6e8ec;${font}`;
+  return `<!DOCTYPE html>
+<html lang="en-AU" style="color-scheme:light only;supported-color-schemes:light only;">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light only">
+<meta name="supported-color-schemes" content="light only">
+<title>Your free guide</title>
+<style>
+  :root { color-scheme: light only; supported-color-schemes: light only; }
+  body, table, td { background-color: #000000; }
+  @media (prefers-color-scheme: dark) { body, .bg { background-color: #000000 !important; } .tw { color: #ffffff !important; } }
+</style>
+</head>
+<body style="margin:0;padding:0;background-color:#000000;" bgcolor="#000000">
+<table role="presentation" class="bg" width="100%" cellpadding="0" cellspacing="0" border="0" bgcolor="#000000" style="background-color:#000000;">
+<tr><td align="center" bgcolor="#000000" style="padding:28px 12px;background-color:#000000;">
+
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" bgcolor="#000000" style="max-width:580px;background-color:#000000;">
+
+<!-- pink top bar -->
+<tr><td bgcolor="${P}" style="background-color:${P};height:6px;line-height:6px;font-size:6px;border-radius:6px 6px 0 0;">&nbsp;</td></tr>
+
+<!-- header -->
+<tr><td bgcolor="#0b0b0e" style="background-color:#0b0b0e;padding:34px 34px 10px;${font}">
+<p style="margin:0 0 18px;"><span style="display:inline-block;border:2px solid ${P};border-radius:99px;padding:6px 14px;font-size:11px;font-weight:bold;letter-spacing:2px;color:${P};${font}">FREE GUIDE</span></p>
+<h1 class="tw" style="margin:0 0 8px;font-size:38px;line-height:1.05;font-weight:800;color:#ffffff;letter-spacing:-1px;${font}">5 jobs to hand to <span style="color:${P};">AI</span> this week.</h1>
+<p style="margin:0;font-size:15px;color:#9aa1ad;${font}">Copy-and-paste prompts. Plain English. You approve everything.</p>
 </td></tr>
-<tr><td style="padding:22px 36px 30px;border-top:1px solid #262a33;font-family:Arial,Helvetica,sans-serif;">
-<p style="margin:0 0 6px;font-size:15px;line-height:1.5;color:#ffffff;"><b>Want to build your first AI worker with me?</b></p>
-<p style="margin:0 0 14px;font-size:14px;line-height:1.5;color:#9aa1ad;">Live on Zoom, Friday 15 January 2027, 12 to 2pm Sydney time. 20 seats, recording included.</p>
-<p style="margin:0;"><a href="https://jenettia.com/workshop" style="color:#ff2aa6;font-size:14px;font-weight:bold;">See the workshop details</a></p>
+
+<!-- cover image -->
+<tr><td bgcolor="#0b0b0e" align="center" style="background-color:#0b0b0e;padding:22px 34px 6px;">
+<a href="${GUIDE_URL}" style="text-decoration:none;"><img src="https://jenettia.com/guide/guide-cover.jpg" width="240" alt="Cover of the free guide: 5 jobs to hand to AI this week" style="display:block;width:240px;max-width:70%;height:auto;border:0;border-radius:10px;"></a>
 </td></tr>
+
+<!-- body -->
+<tr><td bgcolor="#0b0b0e" style="background-color:#0b0b0e;padding:24px 34px 8px;${font}">
+<p class="tw" style="${para}color:#ffffff;font-weight:bold;">${hi}</p>
+<p style="${para}">Thanks for grabbing the guide. Here it is:</p>
+<table role="presentation" cellpadding="0" cellspacing="0" border="0" style="margin:8px 0 26px;"><tr>
+<td bgcolor="${P}" style="background-color:${P};border-radius:99px;">
+<a href="${GUIDE_URL}" style="display:inline-block;padding:16px 32px;font-size:17px;font-weight:bold;color:#000000;text-decoration:none;border-radius:99px;${font}">Download the free guide (PDF) &rarr;</a>
+</td></tr></table>
+<p style="${para}"><span style="color:${P};font-weight:bold;">My tip:</span> don't try all five at once. Pick the job you dislike most, try the prompt three times this week, and see how much faster the third go is.</p>
+<p style="${para}">And remember the golden rule: <span class="tw" style="color:#ffffff;font-weight:bold;">AI drafts, you approve.</span></p>
+<p style="${para}">If you have a question, just reply to this email. It comes straight to me.</p>
+<p class="tw" style="margin:0 0 30px;font-size:17px;font-weight:bold;color:#ffffff;${font}">Jen</p>
+</td></tr>
+
+<!-- workshop panel -->
+<tr><td bgcolor="#0b0b0e" style="background-color:#0b0b0e;padding:0 34px 34px;">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" bgcolor="#1a0b14" style="background-color:#1a0b14;border:1px solid #4a1838;border-radius:14px;">
+<tr><td style="padding:22px 24px;${font}">
+<p style="margin:0 0 6px;font-size:11px;font-weight:bold;letter-spacing:2px;color:${P};${font}">LIVE ON ZOOM</p>
+<p class="tw" style="margin:0 0 8px;font-size:20px;line-height:1.25;font-weight:800;color:#ffffff;${font}">Build your first AI worker with me.</p>
+<p style="margin:0 0 16px;font-size:14px;line-height:1.5;color:#c3c8d0;${font}">Friday 15 January 2027, 12 to 2pm Sydney time. 20 seats, recording included.</p>
+<a href="https://jenettia.com/workshop" style="display:inline-block;font-size:14px;font-weight:bold;color:${P};text-decoration:none;border:2px solid ${P};border-radius:99px;padding:9px 18px;${font}">See the workshop details &rarr;</a>
+</td></tr></table>
+</td></tr>
+
+<!-- pink bottom bar -->
+<tr><td bgcolor="${P}" style="background-color:${P};height:6px;line-height:6px;font-size:6px;border-radius:0 0 6px 6px;">&nbsp;</td></tr>
 </table>
-<p style="margin:16px 0 0;font-family:Arial,Helvetica,sans-serif;font-size:12px;line-height:1.5;color:#9aa1ad;">Jen Ettia · AI workers for small business · Sombrilla Digital, Sydney · ABN 96 507 192 054<br>You're getting this because you asked for the free guide at jenettia.com.</p>
-</td></tr></table></body></html>`;
+
+<p style="margin:18px 0 0;font-size:12px;line-height:1.6;color:#8a909b;${font}">Jen Ettia &middot; AI workers for small business &middot; Sombrilla Digital, Sydney &middot; ABN 96 507 192 054<br>You're getting this because you asked for the free guide at <a href="https://jenettia.com" style="color:${P};">jenettia.com</a>.</p>
+
+</td></tr></table>
+</body></html>`;
 }
 
 function emailText(firstName) {
