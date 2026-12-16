@@ -222,6 +222,16 @@ details p { color: var(--muted); padding-bottom: 0.75rem; }
 .draft-note { padding: 0.75rem 1rem; border-radius: 12px; }
 
 /* Responsive */
+/* AI process audit */
+.audit { border-top: 1px solid var(--line); scroll-margin-top: 1.5rem; }
+.audit .offer-tag { display: inline-block; }
+.audit h2 { margin-top: 0; }
+.audit .price { font-size: 1.6rem; font-weight: 800; margin: 1.5rem 0 1.25rem; }
+.audit .price small { font-size: 0.85rem; font-weight: 500; color: var(--muted); }
+.audit .fine { color: var(--muted); font-size: 0.9rem; margin-top: 0.9rem; }
+.audit .jobs-lists h3 { font-size: 1.15rem; margin: 0 0 0.9rem; }
+.audit .jobs-lists .ticks li:last-child { margin-bottom: 0; }
+
 @media (max-width: 900px) {
   .hero-grid, .jobs-grid, .case, .offer-grid, .about-grid, .guide-grid { grid-template-columns: 1fr; }
   .queue-wrap { max-width: 30rem; }
