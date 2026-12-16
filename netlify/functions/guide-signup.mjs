@@ -5,7 +5,8 @@
 //   BREVO_API_KEY  - the Brevo API key (never put it in this file)
 //   BREVO_LIST_ID  - the Brevo list number for guide signups (3)
 
-const SENDER = { name: "Jen Ettia", email: "jenny@sombrilladigital.com.au" };
+const SENDER = { name: "Jen Ettia", email: "hello@jenettia.com" };
+const REPLY_TO = { name: "Jen Ettia", email: "jenny@sombrilladigital.com.au" };
 const GUIDE_URL = "https://jenettia.com/guide/5-jobs-to-hand-to-AI.pdf";
 
 function esc(s) {
@@ -146,7 +147,7 @@ export default {
       headers,
       body: JSON.stringify({
         sender: SENDER,
-        replyTo: SENDER,
+        replyTo: REPLY_TO,
         to: [{ email, name: firstName || undefined }],
         subject: "Your free guide: 5 jobs to hand to AI this week",
         htmlContent: emailHtml(firstName),
