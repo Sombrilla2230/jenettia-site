@@ -5,7 +5,6 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Jen Ettia: AI workers for small business</title>
 <meta name="description" content="I set up AI workers that draft your replies, quotes and follow-ups for you to approve. Live online workshop or a done-for-you build by Sombrilla Digital.">
-<meta name="robots" content="noindex, nofollow"><!-- PREVIEW ONLY: remove this line at launch -->
 <meta property="og:title" content="Jen Ettia: AI workers for small business">
 <meta property="og:description" content="Your first AI worker running in your business in one afternoon.">
 <meta property="og:type" content="website">
@@ -26,10 +25,6 @@
 <body>
 
 <a class="skip" href="#main">Skip to content</a>
-
-<div class="preview-bar" role="note">
-  Preview draft. Dashed boxes are placeholders for Jen to supply.
-</div>
 
 <header class="site-head">
   <div class="wrap head-inner">
@@ -246,7 +241,7 @@
         <p>Keep the setup pack and add more workers in your own time, using the same method.</p>
       </li>
     </ol>
-    <p class="guarantee"><strong>Setup guarantee.</strong> If your AI worker isn't set up and working by the end of the workshop, I'll finish it with you in a follow-up session, or refund your ticket in full. <a href="/terms">Terms</a></p>
+    <p class="guarantee"><strong>Setup guarantee.</strong> If your AI worker isn't set up and working by the end of the workshop, I'll finish it with you in a follow-up session. If we still can't get it working, I'll refund your ticket in full. <a href="/terms">Terms</a></p>
   </div>
 </section>
 
@@ -412,14 +407,6 @@
       el.hidden = false;
     } catch (e) {}
   })();
-  // Preview only: links still waiting on real URLs say so instead of jumping to the top.
-  document.querySelectorAll('[data-todo]').forEach(function (a) {
-    a.addEventListener('click', function (e) {
-      e.preventDefault();
-      a.setAttribute('data-clicked', '');
-      a.title = 'Placeholder: ' + a.dataset.todo;
-    });
-  });
 </script>
 </body>
 </html>

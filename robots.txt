@@ -1,20 +1,3 @@
-# PRE-LAUNCH: social link-preview robots allowed so shared links show a preview.
-# Search engines still blocked until launch. At launch, replace everything with:
-#   User-agent: *
-#   Allow: /
-#   Sitemap: https://jenettia.com/sitemap.xml
-
-User-agent: LinkedInBot
-Allow: /
-
-User-agent: facebookexternalhit
-Allow: /
-
-User-agent: Facebot
-Allow: /
-
-User-agent: Twitterbot
-Allow: /
-
 User-agent: *
-Disallow: /
+Allow: /
+Sitemap: https://jenettia.com/sitemap.xml

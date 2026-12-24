@@ -7,6 +7,9 @@
 
 const SENDER = { name: "Jen Ettia", email: "hello@jenettia.com" };
 const REPLY_TO = { name: "Jen Ettia", email: "jenny@sombrilladigital.com.au" };
+// Unsubscribing is by email, so one request covers every kind of email we send.
+// When one arrives, remove the person in Brevo within 5 working days (Spam Act).
+const UNSUBSCRIBE_URL = `mailto:${REPLY_TO.email}?subject=unsubscribe`;
 const GUIDE_URL = "https://jenettia.com/guide/5-jobs-to-hand-to-AI.pdf";
 
 function esc(s) {
@@ -82,7 +85,7 @@ function emailHtml(firstName) {
 <tr><td bgcolor="${P}" style="background-color:${P};height:6px;line-height:6px;font-size:6px;border-radius:0 0 6px 6px;">&nbsp;</td></tr>
 </table>
 
-<p style="margin:18px 0 0;font-size:12px;line-height:1.6;color:#8a909b;${font}">Jen Ettia &middot; AI workers for small business &middot; Sombrilla Digital, Sydney &middot; ABN 96 507 192 054<br>You're getting this because you asked for the free guide at <a href="https://jenettia.com" style="color:${P};">jenettia.com</a>.</p>
+<p style="margin:18px 0 0;font-size:12px;line-height:1.6;color:#8a909b;${font}">Jen Ettia &middot; AI workers for small business &middot; Sombrilla Digital, Sydney &middot; ABN 96 507 192 054<br>You're getting this because you asked for the free guide at <a href="https://jenettia.com" style="color:${P};">jenettia.com</a>.<br>Don't want emails from me? <a href="${UNSUBSCRIBE_URL}" style="color:${P};">Unsubscribe</a>, or reply with "unsubscribe" in the subject line.</p>
 
 </td></tr></table>
 </body></html>`;
@@ -106,7 +109,8 @@ Want to build your first AI worker with me? Live on Zoom, Friday 15 January 2027
 https://jenettia.com/workshop
 
 Jen Ettia · Sombrilla Digital, Sydney · ABN 96 507 192 054
-You're getting this because you asked for the free guide at jenettia.com.`;
+You're getting this because you asked for the free guide at jenettia.com.
+Don't want emails from me? Reply with "unsubscribe" in the subject line.`;
 }
 
 export default {

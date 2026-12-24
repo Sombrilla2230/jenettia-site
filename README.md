@@ -8,5 +8,9 @@ Jen Ettia personal brand site. Plain HTML/CSS, hosted on Netlify (project `jen-e
 - Placeholders are marked with the `.ph` class (dashed yellow outline).
 
 ## Before launch
-- Remove the preview bar, the `noindex` meta tags (keep it on thanks.html) and the robots.txt block.
-- Add og:image, fill every `.ph` placeholder, replace `#todo-*` links with real Stripe, Cal.com and social URLs.
+- Fill every remaining `.ph` placeholder: two screenshots in `index.html`; the date, cancellation notice, guarantee window and build deposit terms in `terms.html`; the date in `privacy.html`.
+- Remove the "Draft for Jen to review" note on `terms.html` and `privacy.html` once they are approved.
+- The preview bar, `noindex` tags (kept on `thanks.html` and `404.html`) and the robots.txt block are already removed on this version, so publishing it lets search engines in.
+
+## Unsubscribes
+The guide email asks people to unsubscribe by email. Remove them from Brevo within 5 working days.
