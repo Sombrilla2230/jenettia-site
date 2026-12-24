@@ -8,7 +8,7 @@ Jen Ettia personal brand site. Plain HTML/CSS, hosted on Netlify (project `jen-e
 - Placeholders are marked with the `.ph` class (dashed yellow outline).
 
 ## Before launch
-- Fill every remaining `.ph` placeholder: two screenshots in `index.html`; the date, cancellation notice, guarantee window and build deposit terms in `terms.html`; the date in `privacy.html`.
+- Fill every remaining `.ph` placeholder: the "Last updated" date in `terms.html` and `privacy.html`.
 - Remove the "Draft for Jen to review" note on `terms.html` and `privacy.html` once they are approved.
 - The preview bar, `noindex` tags (kept on `thanks.html` and `404.html`) and the robots.txt block are already removed on this version, so publishing it lets search engines in.
 

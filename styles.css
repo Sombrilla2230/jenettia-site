@@ -125,7 +125,7 @@ section { padding: clamp(4.5rem, 10vw, 8rem) 0; }
 
 /* Proof */
 .section-lede { font-size: 1.15rem; color: var(--muted); }
-.case { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; margin-top: 2.5rem; align-items: start; }
+.case { margin-top: 2.5rem; max-width: 46rem; }
 .case-table { width: 100%; border-collapse: separate; border-spacing: 0; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; }
 .case-table caption { text-align: left; color: var(--muted); font-size: 0.9rem; padding-bottom: 0.75rem; }
 .case-table th, .case-table td { text-align: left; padding: 1rem 1.1rem; border-bottom: 1px solid var(--line); }
@@ -133,8 +133,6 @@ section { padding: clamp(4.5rem, 10vw, 8rem) 0; }
 .case-table thead th { color: var(--muted); font-weight: 500; font-size: 0.88rem; }
 .case-table tbody th { font-weight: 600; }
 .case-table td { font-weight: 700; white-space: nowrap; }
-.case-shots { display: grid; gap: 1rem; }
-.case-shots .ph-box { min-height: 9rem; }
 .case-note { color: var(--muted); margin-top: 2rem; }
 
 /* Offers: the workshop is the entry point */
@@ -247,7 +245,7 @@ details p { color: var(--muted); padding-bottom: 0.75rem; }
   .biz-grid { grid-template-columns: 1fr; }
 }
 @media (max-width: 900px) {
-  .hero-grid, .jobs-grid, .case, .offer-grid, .about-grid, .guide-grid { grid-template-columns: 1fr; }
+  .hero-grid, .jobs-grid, .offer-grid, .about-grid, .guide-grid { grid-template-columns: 1fr; }
   .queue-wrap { max-width: 30rem; }
   .facts-row { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .step-list, .quote-row { grid-template-columns: 1fr; }
