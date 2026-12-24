@@ -220,6 +220,39 @@
   </div>
 </section>
 
+<!-- AI SAFETY CHECKLIST: email capture -->
+<section class="safety" id="ai-safety" aria-labelledby="safety-h">
+  <div class="wrap safety-grid">
+    <div>
+      <p class="offer-tag offer-tag-quiet">Free checklist</p>
+      <h2 id="safety-h">Is your AI safe?</h2>
+      <p class="lede">Getting real value from AI includes knowing where it can trip you up. These 15 plain-English checks take about 15 minutes and show you what to fix first.</p>
+      <form class="guide-form safety-form" name="ai-safety-checklist" method="POST" action="/thanks-checklist" data-netlify="true" netlify-honeypot="bot-field">
+        <input type="hidden" name="subject" value="New AI safety checklist signup (%{submissionId})">
+        <input type="hidden" name="download" value="ai-safety-checklist">
+        <p class="hp"><label>Leave this empty: <input type="text" name="bot-field" tabindex="-1" autocomplete="off"></label></p>
+        <label for="s-fname">First name</label>
+        <input id="s-fname" name="first_name" type="text" autocomplete="given-name" required>
+        <label for="s-email">Email</label>
+        <input id="s-email" name="email" type="email" autocomplete="email" required>
+        <button class="btn btn-primary" type="submit">Send me the checklist</button>
+        <p class="fine">Download it straight away, then get occasional updates. Unsubscribe any time. <a href="/privacy">Privacy policy</a></p>
+      </form>
+    </div>
+    <div class="safety-card">
+      <h3>What you'll check</h3>
+      <ul>
+        <li><b>What you share</b><span>What nobody should ever paste into AI</span></li>
+        <li><b>Who holds your data</b><span>Where it's kept, and if it trains the AI</span></li>
+        <li><b>What AI can do alone</b><span>Access, approvals and the off switch</span></li>
+        <li><b>What AI tells you</b><span>Catching confident mistakes before customers do</span></li>
+        <li><b>Scams that use AI</b><span>Fake voices, fake invoices, urgent requests</span></li>
+      </ul>
+      <p>Includes six staff AI rules you can copy and use today.</p>
+    </div>
+  </div>
+</section>
+
 <!-- HOW THE WORKSHOP WORKS: a real sequence -->
 <section class="steps" aria-labelledby="steps-h">
   <div class="wrap">
@@ -377,6 +410,7 @@
       <a href="#build">Done-for-you build</a>
       <a href="#audit">AI audit</a>
       <a href="#guide">Free guide</a>
+      <a href="#ai-safety">AI safety checklist</a>
       <a href="/privacy">Privacy policy</a>
       <a href="/terms">Refunds and terms</a>
     </nav>

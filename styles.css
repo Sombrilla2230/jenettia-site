@@ -229,6 +229,19 @@ details p { color: var(--muted); padding-bottom: 0.75rem; }
 .audit .jobs-lists h3 { font-size: 1.15rem; margin: 0 0 0.9rem; }
 .audit .jobs-lists .ticks li:last-child { margin-bottom: 0; }
 
+/* AI safety checklist */
+.safety { border-top: 1px solid var(--line); scroll-margin-top: 1.5rem; }
+.safety .offer-tag { display: inline-block; }
+.safety-grid { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(2rem, 6vw, 5rem); align-items: center; }
+.safety-form { margin-top: 2rem; max-width: 30rem; }
+.safety-card { background: var(--surface); border: 1px solid var(--line); border-radius: 24px; padding: clamp(1.5rem, 3vw, 2.25rem); }
+.safety-card ul { list-style: none; margin: 0; padding: 0; }
+.safety-card li { position: relative; padding: 0.95rem 0 0.95rem 2.4rem; border-bottom: 1px solid var(--line); }
+.safety-card li::before { content: ""; position: absolute; left: 0; top: 1.2rem; width: 1.25rem; height: 1.25rem; border: 2px solid var(--accent); border-radius: 6px; }
+.safety-card li b { display: block; line-height: 1.4; }
+.safety-card li span { color: var(--muted); font-size: 0.95rem; }
+.safety-card p { margin: 1.25rem 0 0; color: var(--soft); font-weight: 600; }
+
 /* Businesses Jen runs */
 .biz { border-top: 1px solid var(--line); }
 .biz-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1rem; margin-top: 2.25rem; }
@@ -245,7 +258,7 @@ details p { color: var(--muted); padding-bottom: 0.75rem; }
   .biz-grid { grid-template-columns: 1fr; }
 }
 @media (max-width: 900px) {
-  .hero-grid, .jobs-grid, .offer-grid, .about-grid, .guide-grid { grid-template-columns: 1fr; }
+  .hero-grid, .jobs-grid, .offer-grid, .about-grid, .guide-grid, .safety-grid { grid-template-columns: 1fr; }
   .queue-wrap { max-width: 30rem; }
   .facts-row { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .step-list, .quote-row { grid-template-columns: 1fr; }
