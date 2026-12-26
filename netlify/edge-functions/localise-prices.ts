@@ -46,12 +46,15 @@ export function currencyFor(country: string | undefined): Currency {
   }
 }
 
+const LESSONS = 7; // lessons in the recorded series
+
 const fmt = (n: number) => n.toLocaleString("en-AU");
 
 export function localise(html: string, cur: Currency): string {
   const p = PRICES[cur];
   const value: Record<string, string> = {
     workshop: p.symbol + fmt(p.workshop),
+    lesson: p.symbol + fmt(Math.round(p.workshop / LESSONS)), // "about X a lesson"
     build: p.symbol + fmt(p.build),
     care: p.symbol + fmt(p.care),
     code: cur,
