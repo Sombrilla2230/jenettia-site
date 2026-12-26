@@ -74,9 +74,9 @@ function emailHtml(firstName) {
 <tr><td bgcolor="#0b0b0e" style="background-color:#0b0b0e;padding:0 34px 34px;">
 <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" bgcolor="#1a0b14" style="background-color:#1a0b14;border:1px solid #4a1838;border-radius:14px;">
 <tr><td style="padding:22px 24px;${font}">
-<p style="margin:0 0 6px;font-size:11px;font-weight:bold;letter-spacing:2px;color:${P};${font}">COMING SOON</p>
+<p style="margin:0 0 6px;font-size:11px;font-weight:bold;letter-spacing:2px;color:${P};${font}">RECORDED LESSONS</p>
 <p class="tw" style="margin:0 0 8px;font-size:20px;line-height:1.25;font-weight:800;color:#ffffff;${font}">Build your first AI worker: the recorded lessons.</p>
-<p style="margin:0 0 16px;font-size:14px;line-height:1.5;color:#c3c8d0;${font}">Short video lessons to watch in your own time. I'll email you when they go on sale.</p>
+<p style="margin:0 0 16px;font-size:14px;line-height:1.5;color:#c3c8d0;${font}">Short video lessons to watch in your own time, with a setup pack.</p>
 <a href="https://jenettia.com/workshop" style="display:inline-block;font-size:14px;font-weight:bold;color:${P};text-decoration:none;border:2px solid ${P};border-radius:99px;padding:9px 18px;${font}">See what's in the lessons &rarr;</a>
 </td></tr></table>
 </td></tr>
@@ -105,7 +105,7 @@ If you have a question, just reply to this email. It comes straight to me.
 
 Jen
 
-Want to build your first AI worker? I'm recording a series of short lessons to watch in your own time. I'll email you when they go on sale.
+Want to build your first AI worker? Watch the recorded lessons in your own time.
 https://jenettia.com/workshop
 
 Jen Ettia · Sombrilla Digital, Sydney · ABN 96 507 192 054
