@@ -274,3 +274,6 @@ details p { color: var(--muted); padding-bottom: 0.75rem; }
 .quote footer span { display: block; font-weight: 400; color: var(--muted); font-size: 0.82rem; margin-top: 0.15rem; }
 .case-stat .footnote { font-size: 0.8rem; margin-top: 1rem; }
 .case-stat sup { color: var(--accent); }
+
+/* Space under the lessons heading when no price sits between it and the text */
+.offer h3 + p:not(.price) { margin-top: .75rem; }
