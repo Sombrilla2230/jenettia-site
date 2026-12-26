@@ -19,17 +19,17 @@ interface PriceSet {
 }
 
 export const PRICES: Record<Currency, PriceSet> = {
-  USD: { symbol: "US$", workshop: 65, build: 1800, care: 200,
+  USD: { symbol: "US$", workshop: 99, build: 1800, care: 200,
          note: "Prices are in US dollars. Stripe shows the final amount, in your currency where it can, before you pay." },
-  AUD: { symbol: "A$", workshop: 99, build: 2500, care: 300,
+  AUD: { symbol: "A$", workshop: 149, build: 2500, care: 300,
          note: "Prices are in Australian dollars and include GST." },
-  NZD: { symbol: "NZ$", workshop: 109, build: 2990, care: 340,
+  NZD: { symbol: "NZ$", workshop: 169, build: 2990, care: 340,
          note: "Prices are in New Zealand dollars." },
-  GBP: { symbol: "£", workshop: 49, build: 1400, care: 160,
+  GBP: { symbol: "£", workshop: 79, build: 1400, care: 160,
          note: "Prices are in pounds sterling." },
-  EUR: { symbol: "€", workshop: 59, build: 1650, care: 180,
+  EUR: { symbol: "€", workshop: 89, build: 1650, care: 180,
          note: "Prices are in euros." },
-  CAD: { symbol: "CA$", workshop: 89, build: 2450, care: 275,
+  CAD: { symbol: "CA$", workshop: 135, build: 2450, care: 275,
          note: "Prices are in Canadian dollars." },
 };
 
