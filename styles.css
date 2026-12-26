@@ -153,6 +153,7 @@ section { padding: clamp(4.5rem, 10vw, 8rem) 0; }
 .price { margin-bottom: 1rem; }
 .price span { font-size: 3rem; font-weight: 800; letter-spacing: -0.05em; }
 .price small { font-size: 0.8rem; margin-left: 0.5rem; vertical-align: middle; }
+.per-lesson { font-size: 1.15rem; font-weight: 700; line-height: 1.4; margin-bottom: 1rem; }
 .offer .ticks { margin: 1.25rem 0 1.75rem; }
 .offer .btn-block { margin-top: auto; }
 .next-date { font-weight: 600; }
