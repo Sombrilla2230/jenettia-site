@@ -274,6 +274,7 @@ details p { color: var(--muted); padding-bottom: 0.75rem; }
 
 /* Hero: Jen in front of the network, running up behind the menu */
 .hero { padding-bottom: 0; }
+.pink { color: var(--accent); }
 .hero-art { grid-column: 2; }
 .hero-art img { position: absolute; z-index: -1; top: calc(-5rem - clamp(2.5rem, 6vw, 5rem)); left: 50%; width: min(62vw, 64rem); max-width: none; height: auto; transform: translateX(calc(50vw - 100%)); }
 .hero-copy { grid-row: 1; padding-bottom: 3.5rem; }
