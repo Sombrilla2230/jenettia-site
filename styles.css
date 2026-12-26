@@ -173,14 +173,20 @@ details[open] summary::after { content: "–"; }
 details p { color: var(--muted); padding-bottom: 0.75rem; }
 
 /* Free guide */
-.guide-grid { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(2rem, 6vw, 5rem); align-items: center; background: linear-gradient(135deg, #24101f, var(--surface)); border: 1px solid #3a2034; border-radius: 28px; padding: clamp(1.75rem, 5vw, 3.5rem); }
-.guide-grid > div p { color: var(--soft); }
+.guide { background: var(--accent); color: var(--bg); overflow: clip; }
+.guide-grid { display: grid; grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr); gap: clamp(1.5rem, 4vw, 3.5rem); align-items: center; }
+.guide-pitch h2 { font-size: clamp(2.4rem, 5vw, 4rem); }
+.guide-pitch p { font-size: 1.15rem; margin: 0; }
+.guide-cover { width: 15.5rem; height: auto; border-radius: 12px; transform: rotate(-4deg); box-shadow: 0 30px 50px -20px rgba(60, 0, 40, 0.75); }
+.guide .guide-form { background: #fff; color: #15171c; border-radius: 22px; padding: clamp(1.5rem, 3vw, 2.2rem); }
+.guide .guide-form input { background: #fff; color: #15171c; border: 2px solid #6b6f7a; }
+.guide .guide-form input:focus-visible { border-color: #15171c; outline: 3px solid var(--accent); }
+.guide .guide-form .fine, .guide .guide-form .fine a { color: #4a4e58; }
+.guide .guide-form .btn { box-shadow: none; }
+.guide .guide-form .btn:focus-visible { outline-color: #15171c; }
 .guide-form { display: grid; gap: 0.4rem; }
-.twin { margin: 1.75rem 0 0; max-width: 20rem; }
-.twin img { display: block; width: 100%; height: auto; border-radius: 20px; border: 1px solid #3a2034; box-shadow: 0 30px 60px -30px rgba(0, 0, 0, 0.8); }
-.twin figcaption { margin-top: 0.7rem; font-size: 0.88rem; color: var(--muted); }
 .guide-form label { font-weight: 600; font-size: 0.92rem; }
-.guide-form input { font: inherit; font-size: 1rem; padding: 0.85rem 1rem; border-radius: 12px; border: 1px solid #2c313a; background: var(--bg); color: var(--text); margin-bottom: 0.6rem; }
+.guide-form input { font: inherit; font-size: 1rem; padding: 0.85rem 1rem; border-radius: 12px; border: 1.5px solid #858c99; background: #171a21; color: var(--text); margin-bottom: 0.6rem; }
 .guide-form input:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }
 .guide-form .btn { margin-top: 0.5rem; }
 .hp { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
@@ -330,6 +336,7 @@ details p { color: var(--muted); padding-bottom: 0.75rem; }
 .biz-card .icon { width: 2.2rem; height: 2.2rem; stroke-width: 1.4; }
 
 @media (max-width: 900px) {
+  .guide-cover { width: 13rem; justify-self: center; margin: 0.5rem 0; }
   .hero-grid { min-height: 0; gap: 0; }
   .hero-art { grid-column: 1; position: relative; margin: 0 -1.5rem; }
   .hero-art img { position: static; width: 100%; transform: none; -webkit-mask-image: linear-gradient(transparent, #000 22%); mask-image: linear-gradient(transparent, #000 22%); }
