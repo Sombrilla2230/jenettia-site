@@ -54,7 +54,9 @@ export function localise(html: string, cur: Currency): string {
   const p = PRICES[cur];
   const value: Record<string, string> = {
     workshop: p.symbol + fmt(p.workshop),
-    lesson: p.symbol + fmt(Math.round(p.workshop / LESSONS)), // "about X a lesson"
+    // Rounds up to the next whole amount, so "less than" is always true.
+    lessons: `${LESSONS} lessons for ${p.symbol}${fmt(p.workshop)}${cur === "AUD" ? " including GST" : ""}. ` +
+      `That's less than ${p.symbol}${fmt(Math.floor(p.workshop / LESSONS) + 1)} a lesson.`,
     build: p.symbol + fmt(p.build),
     care: p.symbol + fmt(p.care),
     code: cur,
