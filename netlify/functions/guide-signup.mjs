@@ -97,7 +97,7 @@ function emailHtml(firstName) {
 <tr><td bgcolor="${P}" style="background-color:${P};height:6px;line-height:6px;font-size:6px;border-radius:0 0 6px 6px;">&nbsp;</td></tr>
 </table>
 
-<p style="margin:18px 0 0;font-size:12px;line-height:1.6;color:#8a909b;${font}">Jen Ettia &middot; AI workers for small business &middot; Sombrilla Digital, Sydney &middot; ABN 96 507 192 054<br>You're getting this because you asked for the free guide at <a href="https://jenettia.com" style="color:${P};">jenettia.com</a>.<br>Don't want emails from me? <a href="${UNSUBSCRIBE_URL}" style="color:${P};">Unsubscribe</a>, or reply with "unsubscribe" in the subject line.</p>
+<p style="margin:18px 0 0;font-size:12px;line-height:1.6;color:#8a909b;${font}">Jen Ettia &middot; Small business AI expert &middot; Sombrilla Digital, Sydney &middot; ABN 96 507 192 054<br>You're getting this because you asked for the free guide at <a href="https://jenettia.com" style="color:${P};">jenettia.com</a>.<br>Don't want emails from me? <a href="${UNSUBSCRIBE_URL}" style="color:${P};">Unsubscribe</a>, or reply with "unsubscribe" in the subject line.</p>
 
 </td></tr></table>
 </body></html>`;
@@ -120,7 +120,7 @@ Jen
 Want to build your first AI worker? I'm recording a series of short lessons to watch in your own time. I'll email you when they go on sale.
 https://jenettia.com/workshop
 
-Jen Ettia · Sombrilla Digital, Sydney · ABN 96 507 192 054
+Jen Ettia · Small business AI expert · Sombrilla Digital, Sydney · ABN 96 507 192 054
 You're getting this because you asked for the free guide at jenettia.com.
 Don't want emails from me? Reply with "unsubscribe" in the subject line.`;
 }
