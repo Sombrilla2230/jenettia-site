@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ask for a fresh start review | Jen Ettia</title>
+<meta name="description" content="Tell Jen what you'd like looked at in your business this year: your website, branding, the way you work, sales, costs or getting paid.">
+<link rel="canonical" href="https://jenettia.com/review/">
+<meta property="og:title" content="Ask Jen for a fresh start review">
+<meta property="og:description" content="Tell Jen what you'd like looked at in your business this year.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://jenettia.com/review/">
+<meta property="og:image" content="https://jenettia.com/og-image.png">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,400..800;1,400..800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/styles.css">
+<style>
+  .rv { background: linear-gradient(180deg, rgba(7,8,10,.35), var(--bg) 46rem), url("/img/network-1600.webp") top center / auto 46rem no-repeat, var(--bg); }
+  .rv-grid { display: grid; grid-template-columns: minmax(0, .85fr) minmax(0, 1.15fr); gap: clamp(2rem, 6vw, 5rem); align-items: start; padding-top: clamp(1.5rem, 5vw, 4rem); padding-bottom: 5rem; }
+  .rv h1 { font-size: clamp(2.7rem, 6vw, 4.6rem); line-height: 1; }
+  .rv-talk { margin-top: 2rem; }
+  .rv-talk h2 { font-size: 1.3rem; letter-spacing: -.02em; }
+  .rv-talk p { color: var(--soft); margin-bottom: .6rem; }
+  .rv-talk a { font-weight: 700; }
+  .rv-form { background: #fff; color: #15171c; border-radius: 24px; padding: clamp(1.4rem, 3.5vw, 2.5rem); }
+  .rv-form fieldset { border: 0; padding: 0; margin: 0 0 1.6rem; min-width: 0; }
+  .rv-form legend, .rv-form .lab { display: block; padding: 0; font-weight: 700; font-size: 1.05rem; margin-bottom: .55rem; }
+  .rv-form small { font-weight: 400; font-size: .9rem; color: #4a4e58; }
+  .rv-opts { display: grid; grid-template-columns: 1fr 1fr; gap: .5rem; }
+  .rv-opts.three { grid-template-columns: repeat(3, 1fr); }
+  .rv-opts label { display: flex; align-items: center; gap: .6rem; min-height: 3rem; padding: .5rem .8rem; border: 2px solid #858a95; border-radius: 12px; font-weight: 600; font-size: .98rem; line-height: 1.25; cursor: pointer; }
+  .rv-opts input { width: 1.2rem; height: 1.2rem; margin: 0; flex: none; accent-color: #c4006f; }
+  .rv-opts label:has(:checked) { border-color: #c4006f; background: #fff0f8; }
+  .rv-opts label:has(:focus-visible) { outline: 3px solid #c4006f; outline-offset: 2px; }
+  .rv-opts input:focus-visible { outline: none; }
+  .rv-text { width: 100%; font: inherit; font-size: 1rem; color: #15171c; background: #fff; border: 2px solid #858a95; border-radius: 12px; padding: .8rem 1rem; margin-bottom: 1.2rem; }
+  textarea.rv-text { min-height: 7.5rem; resize: vertical; }
+  .rv-text:focus-visible { outline: 3px solid #c4006f; outline-offset: 1px; }
+  .rv-two { display: grid; grid-template-columns: 1fr 1fr; gap: 0 1rem; }
+  .rv-form .btn { width: 100%; color: #fff; font-size: 1.2rem; font-weight: 800; box-shadow: none; }
+  .rv-form .btn:hover { background: #c4006f; color: #fff; }
+  .rv-form .btn:focus-visible { outline-color: #15171c; }
+  .rv-form .fine, .rv-form .fine a { color: #4a4e58; }
+  .rv-form .fine { margin: 1rem 0 0; }
+  @media (max-width: 860px) { .rv-grid { grid-template-columns: minmax(0, 1fr); } }
+  @media (max-width: 480px) { .rv-two { grid-template-columns: 1fr; } .rv-opts label { padding: .5rem .6rem; font-size: .92rem; } }
+</style>
+</head>
+<body class="rv">
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-head">
+  <div class="wrap head-inner">
+    <a class="wordmark" href="/">Jen Ettia</a>
+    <nav aria-label="Main">
+      <a href="/#workshop">Lessons</a>
+      <a href="/#build">Done-for-you build</a>
+      <a href="/#guide">Free guide</a>
+    </nav>
+  </div>
+</header>
+<main id="main"><div class="wrap rv-grid">
+  <div>
+    <h1>Ask Jen for a fresh start review</h1>
+    <p class="lede">Tell me what you'd like looked at, and I'll go through it with you. A few words is plenty.</p>
+    <div class="rv-talk">
+      <h2>Rather talk?</h2>
+      <p>Call or text <a href="tel:+61414783677">+61 414 783 677</a></p>
+      <p>Email <a href="mailto:hello@sombrilladigital.com.au">hello@sombrilladigital.com.au</a></p>
+      <p><a href="https://calendar.app.google/ULrMz7W51sRHZ6MFA" target="_blank" rel="noopener">Book a free 20-minute call</a></p>
+    </div>
+  </div>
+  <form class="rv-form" name="fresh-start-review" method="POST" action="/review/thanks" data-netlify="true" netlify-honeypot="bot-field">
+    <input type="hidden" name="subject" value="New review request from jenettia.com (%{submissionId})">
+    <!-- guide-signup.mjs uses form_kind to tell this form from the guide form. Keep it. -->
+    <input type="hidden" name="form_kind" value="review">
+    <p class="hp"><label>Leave this empty: <input type="text" name="bot-field" tabindex="-1" autocomplete="off"></label></p>
+    <fieldset>
+      <legend>What would you like looked at? <small>Tick as many as you like</small></legend>
+      <div class="rv-opts">
+          <label><input type="checkbox" name="about_website" value="yes"> My website</label>
+          <label><input type="checkbox" name="about_branding" value="yes"> My branding</label>
+          <label><input type="checkbox" name="about_work" value="yes"> The way I work</label>
+          <label><input type="checkbox" name="about_sales" value="yes"> Getting more customers</label>
+          <label><input type="checkbox" name="about_costs" value="yes"> Cutting costs</label>
+          <label><input type="checkbox" name="about_paid" value="yes"> Getting paid on time</label>
+          <label><input type="checkbox" name="about_security" value="yes"> Keeping data safe</label>
+          <label><input type="checkbox" name="about_unsure" value="yes"> I'm not sure yet</label>
+      </div>
+    </fieldset>
+    <label class="lab" for="r-message">What's bugging you most? <small>Optional</small></label>
+    <textarea class="rv-text" id="r-message" name="message" maxlength="4000"></textarea>
+    <div class="rv-two">
+      <div><label class="lab" for="r-name">Your name</label>
+      <input class="rv-text" id="r-name" name="name" type="text" autocomplete="name" maxlength="100" required></div>
+      <div><label class="lab" for="r-email">Email</label>
+      <input class="rv-text" id="r-email" name="email" type="email" autocomplete="email" maxlength="200" required></div>
+      <div><label class="lab" for="r-phone">Mobile <small id="r-phone-note">Optional</small></label>
+      <input class="rv-text" id="r-phone" name="phone" type="tel" autocomplete="tel" maxlength="40"></div>
+      <div><label class="lab" for="r-web">Website <small>If you have one</small></label>
+      <input class="rv-text" id="r-web" name="website" type="text" inputmode="url" autocomplete="url" maxlength="200"></div>
+    </div>
+    <fieldset>
+      <legend>How should I get back to you?</legend>
+      <div class="rv-opts three">
+        <label><input type="radio" name="reply_by" value="Email" checked> Email</label>
+        <label><input type="radio" name="reply_by" value="Call"> Call</label>
+        <label><input type="radio" name="reply_by" value="Text"> Text</label>
+      </div>
+    </fieldset>
+    <button class="btn btn-primary" type="submit">Ask Jen for a review</button>
+    <p class="fine">I'll only use your details to reply to you. <a href="/privacy">Privacy policy</a></p>
+  </form>
+</div></main>
+<footer class="site-foot">
+  <div class="wrap">
+    <p class="fine">&copy; Jen Ettia. Built by Sombrilla Digital, Sydney. <a href="/privacy">Privacy policy</a> &middot; <a href="/terms">Refunds and terms</a></p>
+  </div>
+</footer>
+<script>
+  // Newsletter links can tick a box, e.g. /review/?about=costs
+  (new URLSearchParams(location.search).get('about') || '').split(',').forEach(function (k) {
+    var box = /^[a-z]+$/.test(k) && document.querySelector('[name="about_' + k + '"]');
+    if (box) box.checked = true;
+  });
+  // A call or text needs a mobile number
+  var phone = document.getElementById('r-phone'), note = document.getElementById('r-phone-note');
+  function sync() {
+    phone.required = document.querySelector('[name="reply_by"]:checked').value !== 'Email';
+    note.textContent = phone.required ? '' : 'Optional';
+  }
+  document.querySelectorAll('[name="reply_by"]').forEach(function (r) { r.addEventListener('change', sync); });
+  sync();
+</script>
+</body>
+</html>

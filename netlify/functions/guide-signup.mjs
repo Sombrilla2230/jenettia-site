@@ -1,3 +1,5 @@
+// Netlify runs this after every form submission on the site.
+// On each review request (/review/): emails the request to Jen via Brevo. Nothing else.
 // On each free-guide signup:
 //   1. adds the person to the Brevo list (for future updates)
 //   2. emails them the guide straight away via Brevo
@@ -10,6 +12,16 @@ const REPLY_TO = { name: "Jen Ettia", email: "jenny@sombrilladigital.com.au" };
 // Unsubscribing is by email, so one request covers every kind of email we send.
 // When one arrives, remove the person in Brevo within 5 working days (Spam Act).
 const UNSUBSCRIBE_URL = `mailto:${REPLY_TO.email}?subject=unsubscribe`;
+// Review requests go to both inboxes, so one mailbox problem can't hide an enquiry.
+const REVIEW_TO = [
+  { name: "Jen Ettia", email: REPLY_TO.email },
+  { name: "Jen Ettia", email: "hello@sombrilladigital.com.au" },
+];
+const REVIEW_TOPICS = {
+  about_website: "Website", about_branding: "Branding", about_work: "The way they work",
+  about_sales: "Getting more customers", about_costs: "Cutting costs", about_paid: "Getting paid on time",
+  about_security: "Keeping data safe", about_unsure: "Not sure yet",
+};
 const GUIDE_URL = "https://jenettia.com/guide/5-jobs-to-hand-to-AI.pdf";
 
 function esc(s) {
@@ -113,14 +125,46 @@ You're getting this because you asked for the free guide at jenettia.com.
 Don't want emails from me? Reply with "unsubscribe" in the subject line.`;
 }
 
+async function sendReviewRequest(data) {
+  const get = (k, max) => String(data[k] || "").trim().slice(0, max);
+  const name = get("name", 100);
+  const email = get("email", 200);
+  const topics = Object.keys(REVIEW_TOPICS).filter((k) => data[k]).map((k) => REVIEW_TOPICS[k]);
+  const rows = [
+    ["Name", name], ["Email", email], ["Mobile", get("phone", 40)], ["Website", get("website", 200)],
+    ["Reply by", get("reply_by", 20)], ["Wants looked at", topics.join(", ")], ["Message", get("message", 4000)],
+  ].map(([k, v]) => [k, v || "(left blank)"]);
+
+  const apiKey = Netlify.env.get("BREVO_API_KEY");
+  if (!apiKey) throw new Error("Review request NOT emailed: BREVO_API_KEY is missing. It is saved in Netlify Forms.");
+  const res = await fetch("https://api.brevo.com/v3/smtp/email", {
+    method: "POST",
+    headers: { "api-key": apiKey, "content-type": "application/json", accept: "application/json" },
+    body: JSON.stringify({
+      sender: { name: "jenettia.com review form", email: SENDER.email },
+      replyTo: name ? { name, email } : { email },
+      to: REVIEW_TO,
+      subject: `New review request from ${name.replace(/\s+/g, " ") || email}`,
+      htmlContent: `<div style="font-family:Arial,Helvetica,sans-serif;font-size:16px;line-height:1.5;color:#15171c;">${rows.map(([k, v]) => `<p style="margin:0 0 12px;"><strong>${k}:</strong> ${esc(v).replace(/\n/g, "<br>")}</p>`).join("")}<p style="margin:20px 0 0;color:#4a4e58;">Reply to this email to answer them directly.</p></div>`,
+      textContent: rows.map(([k, v]) => `${k}: ${v}`).join("\n") + "\n\nReply to this email to answer them directly.",
+      tags: ["review-request"],
+    }),
+  });
+  if (!res.ok) throw new Error(`Review request NOT emailed: Brevo ${res.status} ${await res.text()}. It is saved in Netlify Forms.`);
+  console.log("Review request emailed to Jen");
+}
+
 export default {
   async formSubmitted(event) {
     const data = event.data || {};
     const email = String(data.email || "").trim().toLowerCase();
     const firstName = String(data.first_name || "").trim().slice(0, 60);
 
-    // Only the guide form has these fields; ignore spam caught by the honeypot.
+    // Ignore spam caught by the honeypot.
     if (!email || !email.includes("@") || data["bot-field"]) return;
+
+    // Review requests stop here: these people didn't ask for the guide or the mailing list.
+    if (data.form_kind === "review") return sendReviewRequest(data);
 
     const apiKey = Netlify.env.get("BREVO_API_KEY");
     const listId = Number(Netlify.env.get("BREVO_LIST_ID"));

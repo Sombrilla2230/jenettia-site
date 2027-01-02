@@ -4,6 +4,7 @@ Jen Ettia personal brand site. Plain HTML/CSS, hosted on Netlify (project `jen-e
 
 - `index.html` one-page site; `privacy.html`, `terms.html`, `thanks.html` (free-guide form success), `404.html`
 - Email capture uses Netlify Forms (form name `free-guide`).
+- `review/` is the newsletter review request page (form `fresh-start-review`). `guide-signup.mjs` emails each request to Jen; its hidden `form_kind` field keeps those people off the guide list. Links can tick a box with `?about=costs`.
 - Prices: the static page shows USD. `netlify/edge-functions/localise-prices.ts` swaps in AUD, NZD, GBP, EUR or CAD by visitor country (elements marked `data-price`). Change prices in its `PRICES` table, and keep them identical to the Stripe price's currency options. Test with `?currency=AUD`.
 
 ## Terms and privacy
