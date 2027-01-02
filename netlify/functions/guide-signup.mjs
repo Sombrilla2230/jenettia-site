@@ -15,7 +15,7 @@ const UNSUBSCRIBE_URL = `mailto:${REPLY_TO.email}?subject=unsubscribe`;
 // Review requests go to both inboxes, so one mailbox problem can't hide an enquiry.
 const REVIEW_TO = [
   { name: "Jen Ettia", email: REPLY_TO.email },
-  { name: "Jen Ettia", email: "hello@sombrilladigital.com.au" },
+  { name: "Jen Ettia", email: "hello@jenettia.com" },
 ];
 const REVIEW_TOPICS = {
   about_website: "Website", about_branding: "Branding", about_work: "The way they work",
